@@ -1,6 +1,6 @@
 # Database Creation 
 
-## Todo
+## TODO
 - [X] Download appropriate pages for currently players
 - [ ] Move downloads to AWS
 - [ ] Parse downloads to create JSON files
