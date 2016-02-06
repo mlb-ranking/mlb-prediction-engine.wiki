@@ -1,9 +1,12 @@
 # Database Creation 
 
 ## Todo
-* Add all current players
-* Add backlog of previous years
-* Add global average for each year as a baseline for all stats. (i.e. store season averages for important stats to compare between years more accurately) 
+- [X] Download appropriate pages for currently players
+- [ ] Move downloads to AWS
+- [ ] Parse downloads to create JSON files
+- [ ] (Optional) Implement MongoDB or other DBMS to optimize performance
+- [ ] Add Backlog of current players 
+- [ ] Create weights for stats of each year to allow comparisons across years. (Simple idea - store season averages for each stat) 
 
 ## Players Model
 ### Stats
