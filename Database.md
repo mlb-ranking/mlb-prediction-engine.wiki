@@ -4,7 +4,7 @@
 - [X] Download appropriate pages for currently players
 - [ ] Move downloads to AWS
 - [ ] Parse downloads to create JSON files
-- [ ] (Optional) Implement MongoDB or other DBMS to optimize performance
+- [ ] Implement MongoDB or other DBMS to optimize performance
 - [ ] Add Backlog of current players 
 - [ ] Create weights for stats of each year to allow comparisons across years. (Simple idea - store season averages for each stat) 
 
