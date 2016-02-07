@@ -20,7 +20,7 @@
 - [ ] Analyze scouting ranks 
 
 ### API
-- [ ] [Create API](wikilink)
+- [ ] [Create API](https://github.com/JoshuaRogan/mlb-ranking/wiki/Data-APIs)
 
 ## Players Model
 ### Stats
